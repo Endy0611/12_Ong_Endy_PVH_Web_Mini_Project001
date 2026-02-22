@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav class="shadow-lg sticky top-0 z-50 bg-white" style="height: fit-content;">
+        <div class="bg-red-900 py-2">
+            <div class="container m-auto flex justify-between">
+                <div class="flex gap-2">
+                    <img src="/img/sms-tracking.png" alt>
+                    <img src="/img/facebook.png" alt>
+                </div>
+                <div class="flex gap-2 items-center">
+                    <p class="text-white">English(UK)</p>
+                    <img src="/img/arrow-down.png" alt>
+                </div>
+            </div>
+        </div>
+
+        <div class="container m-auto" style="height: fit-content;">
+            <div class="flex justify-between items-center">
+                <div class="logo">
+                    <img src="/img/logo (1).png" alt style="height: 90px; padding: 10px;">
+                </div>
+
+                <div class="flex items-center bg-gray-100 rounded-lg overflow-hidden w-96">
+                    <input type="search" id="search" placeholder="What are you looking for?"
+                        class="flex-1 bg-transparent px-3 py-2 text-gray-500 placeholder-gray-400 outline-none text-sm">
+                    <button class="bg-red-800 hover:bg-red-900 transition-colors px-3 py-2 m-1 rounded-lg">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="flex items-center">
+                    <a href="index.html" class="hover:text-red-900 mx-3">Explore</a>
+                    <a href="museum.html" class="text-red-900 mx-3"><b>Museum</b></a>
+                    <a href="eventDetailPage.html" class="hover:text-red-900 mx-3">Events</a>
+                    <a href="museumDetail.html" class="hover:text-red-900 mx-3">About Us</a>
+                    <a href class="hover:text-red-900 mx-3">FAQ</a>
+                </div>
+
+                <div class="flex gap-3">
+                    <div>
+                        <img src="/img/Group 1000005237.png" alt="">
+                    </div>
+                    <div class="profile">
+                        <img src="/img/EndyOng.png" alt class="h-10 w-10 object-cover rounded-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <div class="relative h-140 overflow-hidden">
+            <img src="img/page3/Frame 1000005266.png" class="w-full h-full object-cover">
+        </div>
+
+        <div class="p-10">
+
+            <h2 class="text-2xl font-bold mb-5">Museums <span class="text-red-800 underline">Near You</span></h2>
+
+            <div class="flex items-center gap-3 mb-4">
+                <div class="flex items-center border border-gray-300 rounded-lg px-4 py-2 flex-1 max-w-md">
+                    <input type="text" placeholder="Enter your location or use current location"
+                        class="outline-none text-sm flex-1 text-gray-500">
+                    <button class="bg-red-800 text-white w-8 h-8 rounded-lg flex items-center justify-center ml-2">
+                        <i class="fa-solid fa-location-crosshairs text-sm"></i>
+                    </button>
+                </div>
+                <div class="flex items-center gap-2 ml-auto">
+                    <span class="text-sm text-gray-500">Distance:</span>
+                    <select class="border border-gray-300 rounded-lg px-3 py-2 text-sm">
+                        <option>Within 5 km</option>
+                        <option>Within 10 km</option>
+                        <option>Within 20 km</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="w-full h-72 rounded-xl overflow-hidden mb-10">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62539.22391289657!2d104.87710!3d11.56245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109513dc76a6be3%3A0x9c010ee85ab525bb!2sPhnom%20Penh!5e0!3m2!1sen!2skh!4v1699999999999"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+            <h2 class="text-2xl font-bold mb-5">Museum <span class="text-red-800 underline">In Your Area</span></h2>
+
+            <div class="flex flex-wrap gap-5">
+
+                <div class="flex gap-4 bg-white rounded-2xl overflow-hidden shadow-sm basis-5/12 grow">
+                    <img src="img/page3/Rectangle 215 (2).png" class="w-44 h-44 object-cover flex-shrink-0">
+                    <div class="flex flex-col justify-between py-4 pr-4 flex-1">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-bold text-lg mb-1">National Museum</p>
+                                <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                            </div>
+                            <div class="w-9 h-9 bg-gray-100 rounded-full flex items-center shadow-lg justify-center">
+                                <i class="fa-regular fa-heart text-red-400"></i>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                            <i class="fa-regular fa-circle-dot text-red-800"></i>
+                            <span>Teuk Thlar, Phnom Penh</span>
+                            <span class="bg-red-100 text-red-800 text-xs font-semibold px-3 py-0.5 rounded-full">2.5
+                                km</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                            <i class="fa-regular fa-clock text-red-800"></i>
+                            <span>Open today: <span class="font-bold text-black">10AM - 5PM</span></span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-1">
+                                <i class="fa-solid fa-star text-yellow-400"></i>
+                                <span class="font-semibold text-sm">4.8</span>
+                                <span class="text-gray-400 text-sm">(100+)</span>
+                            </div>
+                            <button class="bg-red-700 text-white font-bold text-sm px-5 py-2 rounded-xl">View
+                                Detail</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 bg-white rounded-2xl overflow-hidden shadow-sm basis-5/12 grow">
+                    <img src="/img/page3/Rectangle 215.png" class="w-44 h-44 object-cover flex-shrink-0">
+                    <div class="flex flex-col justify-between py-4 pr-4 flex-1">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-bold text-lg mb-1">National Museum</p>
+                                <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                            </div>
+                            <div class="w-9 h-9 bg-gray-100 rounded-full flex items-center shadow-lg justify-center">
+                                <i class="fa-regular fa-heart text-red-400"></i>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                            <i class="fa-regular fa-circle-dot text-red-800"></i>
+                            <span>Teuk Thlar, Phnom Penh</span>
+                            <span class="bg-red-100 text-red-800 text-xs font-semibold px-3 py-0.5 rounded-full">2.5
+                                km</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                            <i class="fa-regular fa-clock text-red-800"></i>
+                            <span>Open today: <span class="font-bold text-black">10AM - 5PM</span></span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-1">
+                                <i class="fa-solid fa-star text-yellow-400"></i>
+                                <span class="font-semibold text-sm">4.8</span>
+                                <span class="text-gray-400 text-sm">(100+)</span>
+                            </div>
+                            <button class="bg-red-700 text-white font-bold text-sm px-5 py-2 rounded-xl">View
+                                Detail</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 bg-white rounded-2xl overflow-hidden shadow-sm basis-5/12 grow">
+                    <img src="img/page3/Rectangle 205 (5).png" class="w-44 h-44 object-cover flex-shrink-0">
+                    <div class="flex flex-col justify-between py-4 pr-4 flex-1">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-bold text-lg mb-1">National Museum</p>
+                                <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                            </div>
+                            <div class="w-9 h-9 bg-gray-100 rounded-full flex items-center shadow-lg justify-center">
+                                <i class="fa-regular fa-heart text-red-400"></i>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                            <i class="fa-regular fa-circle-dot text-red-800"></i>
+                            <span>Teuk Thlar, Phnom Penh</span>
+                            <span class="bg-red-100 text-red-800 text-xs font-semibold px-3 py-0.5 rounded-full">2.5
+                                km</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                            <i class="fa-regular fa-clock text-red-800"></i>
+                            <span>Open today: <span class="font-bold text-black">10AM - 5PM</span></span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-1">
+                                <i class="fa-solid fa-star text-yellow-400"></i>
+                                <span class="font-semibold text-sm">4.8</span>
+                                <span class="text-gray-400 text-sm">(100+)</span>
+                            </div>
+                            <button class="bg-red-700 text-white font-bold text-sm px-5 py-2 rounded-xl">View
+                                Detail</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 bg-white rounded-2xl overflow-hidden shadow-sm basis-5/12 grow">
+                    <img src="img/page3/Rectangle 205 (6).png" class="w-44 h-44 object-cover flex-shrink-0">
+                    <div class="flex flex-col justify-between py-4 pr-4 flex-1">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-bold text-lg mb-1">National Museum</p>
+                                <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                            </div>
+                            <div class="w-9 h-9 bg-gray-100 rounded-full flex items-center shadow-lg justify-center">
+                                <i class="fa-regular fa-heart text-red-400"></i>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                            <i class="fa-regular fa-circle-dot text-red-800"></i>
+                            <span>Teuk Thlar, Phnom Penh</span>
+                            <span class="bg-red-100 text-red-800 text-xs font-semibold px-3 py-0.5 rounded-full">2.5
+                                km</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                            <i class="fa-regular fa-clock text-red-800"></i>
+                            <span>Open today: <span class="font-bold text-black">10AM - 5PM</span></span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-1">
+                                <i class="fa-solid fa-star text-yellow-400"></i>
+                                <span class="font-semibold text-sm">4.8</span>
+                                <span class="text-gray-400 text-sm">(100+)</span>
+                            </div>
+                            <button class="bg-red-700 text-white font-bold text-sm px-5 py-2 rounded-xl">View
+                                Detail</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <h1 class="text-3xl font-bold text-center mt-10 mb-8">Museum <span
+                    class="text-red-800 underline">Collections</span></h1>
+
+            <div class="flex gap-6 mb-6">
+                <div class="flex-1">
+                    <p class="text-sm font-semibold mb-2">Search for</p>
+                    <div class="flex items-center border border-gray-200 rounded-lg px-4 py-2 gap-2">
+                        <input type="text" placeholder="Search by title..."
+                            class="flex-1 outline-none text-sm text-gray-400">
+                        <button class="bg-red-800 text-white w-8 h-8 rounded-lg flex items-center justify-center">
+                            <i class="fa-solid fa-magnifying-glass text-sm"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="w-80">
+                    <p class="text-sm font-semibold mb-2">Category</p>
+                    <select
+                        class="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-600 outline-none">
+                        <option>All categories</option>
+                        <option>Painting</option>
+                        <option>Sculpture</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="flex justify-between items-center mb-5">
+                <p class="text-sm text-gray-500">Showing 1 to 10 of 100 items</p>
+                <div class="flex items-center gap-2">
+                    <span class="text-sm text-gray-500">Sort by:</span>
+                    <select class="border border-gray-200 rounded-lg px-4 py-2 text-sm outline-none">
+                        <option>Latest</option>
+                        <option>Oldest</option>
+                        <option>Popular</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="flex gap-5 mb-5">
+
+                <div class="flex-1 rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?w=500&q=80"
+                            class="w-full h-48 object-cover">
+                        <div
+                            class="absolute top-3 right-3 w-9 h-9 bg-white rounded-full flex items-center justify-center shadow">
+                            <i class="fa-regular fa-heart text-red-800"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <p class="font-bold text-base mb-1">National Museum</p>
+                        <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                        <p class="text-xs text-gray-500 mb-4 leading-5">The National Museum of Cambodia is located on
+                            Street 13 in central Phnom Penh, next to the Royal Pal...</p>
+                        <div class="flex justify-between items-center mb-3">
+                            <span
+                                class="border border-gray-300 text-gray-500 text-xs px-3 py-1 rounded-full">Painting</span>
+                            <div class="flex gap-0.5">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                            </div>
+                        </div>
+                        <button class="ml-auto block bg-red-800 text-white font-bold text-sm px-6 py-3 rounded-xl">Read more</button>
+                    </div>
+                </div>
+
+                <div class="flex-1 rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?w=500&q=80"
+                            class="w-full h-48 object-cover">
+                        <div
+                            class="absolute top-3 right-3 w-9 h-9 bg-white rounded-full flex items-center justify-center shadow">
+                            <i class="fa-regular fa-heart text-red-800"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <p class="font-bold text-base mb-1">National Museum</p>
+                        <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                        <p class="text-xs text-gray-500 mb-4 leading-5">The National Museum of Cambodia is located on
+                            Street 13 in central Phnom Penh, next to the Royal Pal...</p>
+                        <div class="flex justify-between items-center mb-3">
+                            <span
+                                class="border border-gray-300 text-gray-500 text-xs px-3 py-1 rounded-full">Painting</span>
+                            <div class="flex gap-0.5">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                            </div>
+                        </div>
+                        <button class="ml-auto block bg-red-800 text-white font-bold text-sm px-6 py-3 rounded-xl">Read more</button>
+                    </div>
+                </div>
+
+                <div class="flex-1 rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?w=500&q=80"
+                            class="w-full h-48 object-cover">
+                        <div
+                            class="absolute top-3 right-3 w-9 h-9 bg-white rounded-full flex items-center justify-center shadow">
+                            <i class="fa-regular fa-heart text-red-800"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <p class="font-bold text-base mb-1">National Museum</p>
+                        <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                        <p class="text-xs text-gray-500 mb-4 leading-5">The National Museum of Cambodia is located on
+                            Street 13 in central Phnom Penh, next to the Royal Pal...</p>
+                        <div class="flex justify-between items-center mb-3">
+                            <span
+                                class="border border-gray-300 text-gray-500 text-xs px-3 py-1 rounded-full">Painting</span>
+                            <div class="flex gap-0.5">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                            </div>
+                        </div>
+                        <button class="ml-auto block bg-red-800 text-white font-bold text-sm px-6 py-3 rounded-xl">Read more</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="flex gap-5 mb-8">
+
+                <div class="flex-1 rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?w=500&q=80"
+                            class="w-full h-48 object-cover">
+                        <div
+                            class="absolute top-3 right-3 w-9 h-9 bg-white rounded-full flex items-center justify-center shadow">
+                            <i class="fa-regular fa-heart text-red-800"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <p class="font-bold text-base mb-1">National Museum</p>
+                        <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                        <p class="text-xs text-gray-500 mb-4 leading-5">The National Museum of Cambodia is located on
+                            Street 13 in central Phnom Penh, next to the Royal Pal...</p>
+                        <div class="flex justify-between items-center mb-3">
+                            <span
+                                class="border border-gray-300 text-gray-500 text-xs px-3 py-1 rounded-full">Painting</span>
+                            <div class="flex gap-0.5">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                            </div>
+                        </div>
+                        <button class="ml-auto block bg-red-800 text-white font-bold text-sm px-6 py-3 rounded-xl">Read more</button>
+                    </div>
+                </div>
+
+                <div class="flex-1 rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?w=500&q=80"
+                            class="w-full h-48 object-cover">
+                        <div
+                            class="absolute top-3 right-3 w-9 h-9 bg-white rounded-full flex items-center justify-center shadow">
+                            <i class="fa-regular fa-heart text-red-800"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <p class="font-bold text-base mb-1">National Museum</p>
+                        <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                        <p class="text-xs text-gray-500 mb-4 leading-5">The National Museum of Cambodia is located on
+                            Street 13 in central Phnom Penh, next to the Royal Pal...</p>
+                        <div class="flex justify-between items-center mb-3">
+                            <span
+                                class="border border-gray-300 text-gray-500 text-xs px-3 py-1 rounded-full">Painting</span>
+                            <div class="flex gap-0.5">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                            </div>
+                        </div>
+                        <button class="ml-auto block bg-red-800 text-white font-bold text-sm px-6 py-3 rounded-xl">Read more</button>
+                    </div>
+                </div>
+
+                <div class="flex-1 rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="relative">
+                        <img src="/img/page3/Frame 1000005266.png"
+                            class="w-full h-48 object-cover">
+                        <div
+                            class="absolute top-3 right-3 w-9 h-9 bg-white rounded-full flex items-center justify-center shadow">
+                            <i class="fa-regular fa-heart text-red-800"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <p class="font-bold text-base mb-1">National Museum</p>
+                        <div class="w-10 h-0.5 bg-red-800 mb-3"></div>
+                        <p class="text-xs text-gray-500 mb-4 leading-5">The National Museum of Cambodia is located on
+                            Street 13 in central Phnom Penh, next to the Royal Pal...</p>
+                        <div class="flex justify-between items-center mb-3">
+                            <span
+                                class="border border-gray-300 text-gray-500 text-xs px-3 py-1 rounded-full">Painting</span>
+                            <div class="flex gap-0.5">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                            </div>
+                        </div>
+                        <button class="ml-auto block bg-red-800 text-white font-bold text-sm px-6 py-3 rounded-xl">Read more</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="flex justify-center items-center gap-2">
+                <span class="text-gray-400 text-sm px-2 cursor-pointer">Previous</span>
+                <button class="w-8 h-8 bg-red-800 text-white rounded-lg text-sm font-bold">1</button>
+                <button class="w-8 h-8 border border-gray-200 rounded-lg text-sm text-gray-600">2</button>
+                <button class="w-8 h-8 border border-gray-200 rounded-lg text-sm text-gray-600">3</button>
+                <span class="text-gray-400 text-sm">...</span>
+                <button class="w-8 h-8 border border-gray-200 rounded-lg text-sm text-gray-600">10</button>
+                <span class="text-gray-700 text-sm px-2 font-semibold cursor-pointer">Next</span>
+            </div>
+        </div>
+    </main>
+
+
+    <footer class="mt-20">
+        <div class="container m-auto mb-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+                <div class="left1">
+                    <img src="/img/logo (1).png" alt style="height: 100px;">
+                    <p class="mt-3">Solid Stone, Eternal Memory</p>
+                </div>
+
+                <div class="left2">
+                    <h3 class="font-bold text-lg mb-4">Explore</h3>
+                    <p class="mb-2">Homepage</p>
+                    <p class="mb-2">Events</p>
+                    <p class="mb-2">Museum</p>
+                    <p class="mb-2">About Us</p>
+                </div>
+
+                <div class="left3">
+                    <h3 class="font-bold text-lg mb-4">Address</h3>
+                    <p class="mb-4">#12, St 323, Sangkat Beoung kak II, khan
+                        Toul kork, Phnom Penh, Cambodia</p>
+                    <h3 class="font-bold text-lg mb-2">Contacts</h3>
+                    <p>Contact information here</p>
+                </div>
+
+                <div class="right2">
+                    <h3 class="font-bold text-lg mb-4">Sponsor</h3>
+                    <div class="flex gap-3 mb-4">
+                        <img src="/img/footer/Untitled design (6) 1.png" alt class="h-12">
+                        <img src="/img/footer/Webcash.png" alt class="h-12">
+                    </div>
+                    <img src="/img/footer/PTC 1.png" alt class="h-12">
+                </div>
+            </div>
+        </div>
+
+        <div class="flex overflow-hidden">
+            <img src="/img/footer/pic1.png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (2).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (3).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (4).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (5).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (6).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1.png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (2).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (3).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (4).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (5).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (7).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+        </div>
+
+        <div class="bg-red-800 text-white text-center py-3 text-sm">
+            © 2025 Korea Software HRD Center | All Rights Reserved
+        </div>
+    </footer>
+</body>
+
+</html>

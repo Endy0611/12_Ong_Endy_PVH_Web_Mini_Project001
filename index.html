@@ -1,0 +1,395 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <nav class="shadow-lg sticky top-0 z-50 bg-white" style="height: fit-content;">
+        <div class="bg-red-800 py-2">
+            <div class="container m-auto flex justify-between">
+                <div class="flex gap-2">
+                    <img src="/img/sms-tracking.png" alt>
+                    <img src="/img/facebook.png" alt>
+                </div>
+                <div class="flex gap-2 items-center">
+                    <p class="text-white">English(UK)</p>
+                    <img src="/img/arrow-down.png" alt>
+                </div>
+            </div>
+        </div>
+
+        <div class="container m-auto" style="height: fit-content;">
+            <div class="flex justify-between items-center">
+                <div class="logo">
+                    <img src="/img/logo (1).png" alt style="height: 90px; padding: 10px;">
+                </div>
+
+                <div class="flex items-center bg-gray-100 rounded-lg overflow-hidden w-96">
+                    <input type="search" id="search" placeholder="What are you looking for?"
+                        class="flex-1 bg-transparent px-3 py-2 text-gray-500 placeholder-gray-400 outline-none text-sm">
+                    <button class="bg-red-800 hover:bg-red-800 transition-colors px-3 py-2 m-1 rounded-lg">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="flex items-center">
+                    <a href="#" class="text-red-900 mx-3"><b>Explore</b></a>
+                    <a href="museum.html" class="hover:text-red-900 mx-3">Museum</a>
+                    <a href="/eventDetailPage.html" class="hover:text-red-900 mx-3">Events</a>
+                    <a href="museumDetail.html" class="hover:text-red-900 mx-3">About Us</a>
+                    <a href class="hover:text-red-900 mx-3">FAQ</a>
+                </div>
+
+                <div class="flex gap-3">
+                    <button
+                        class="border-2 border-red-800 text-red-800 hover:bg-red-800 hover:text-white transition-colors px-4 py-2 rounded-lg">
+                        <b>Sign Up</b>
+                    </button>
+                    <button class="bg-red-800 hover:bg-red-800 px-4 py-2 rounded-lg text-white transition-colors">
+                        <b>Log In</b>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main style="min-height: 100vh;">
+        <div class="container m-auto">
+            <div class="banner">
+                <div class="banner-img relative">
+                    <img src="/img/66ab09479375800877d99837d690d28c198075e7.png" class="w-full object-cover" alt>
+                    <div class="absolute inset-0 flex justify-between items-center px-20">
+                        <div class="max-w-xl">
+                            <p class="text-6xl leading-tight mb-4">
+                                Step into the museum <br> with <span class="text-red-600">SelaMonty</span>
+                            </p>
+                            <p class="text-lg mb-6">Where art meets emotion
+                                and time slows down.</p>
+                            <button
+                                class="border-2 flex items-center gap-3 border-red-800 text-red-800 hover:bg-red-800 hover:text-white transition-colors px-6 py-3 rounded-lg">
+                                <b>Explore</b>
+                                <img src="/img/arrow-right.png" alt class="w-5 h-5">
+                            </button>
+                        </div>
+                        <img src="/img/haknukmean 1.png" class="max-w-md" alt>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-3xl font-bold">Popular <span class="text-red-800 underline">Museum</span></h2>
+                <a href="#" class="text-red-800 font-semibold">Read more →</a>
+            </div>
+
+            <div class="flex flex-wrap gap-5">
+
+                <div class="bg-red-800 rounded-2xl p-5 flex gap-4 basis-5/12 grow">
+                    <img src="/img/national-museum-of-cambodia.png" class="w-44 h-44 rounded-xl object-cover">
+                    <div class="flex flex-col justify-between flex-1">
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-regular fa-star text-yellow-400 text-sm"></i>
+                                <span class="text-white text-sm">(3245 reviews)</span>
+                            </div>
+                            <p class="text-white font-black text-sm mb-2">NATIONAL MUSEUM OF CAMBODIA</p>
+                            <p class="text-white text-xs leading-5">The museum houses one of the world's largest
+                                collections of Khmer art, including sculptural, Khmer ceramics, bronzes, and
+                                ethnographic objects.</p>
+                        </div>
+                        <div class="flex gap-3 mt-3">
+                            <button class="bg-white text-red-800 font-bold text-sm px-5 py-2 rounded-lg">Button</button>
+                            <button
+                                class="border-2 border-white text-white font-bold text-sm px-5 py-2 rounded-lg">Button</button>
+                        </div>
+                    </div>
+                    <div class="w-px border-l border-dashed border-white opacity-40"></div>
+                    <div class="flex flex-col justify-between w-36">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <p class="text-white font-semibold text-sm">Information</p>
+                                <img src="/img/romdol.png" class="w-8 h-8 opacity-70" alt="">
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <i class="fa-solid fa-location-dot text-white text-xs"></i>
+                                <span class="text-white text-xs">Phnom Penh, Cambodia</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-phone text-white text-xs"></i>
+                                <span class="text-white text-xs">+855 (0)23 211 753</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-center">
+                            <img src="/img/romdol.png" class="w-10 h-10 opacity-50" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-red-800 rounded-2xl p-5 flex gap-4 basis-5/12 grow">
+                    <img src="/img/national-museum-of-cambodia.png" class="w-44 h-44 rounded-xl object-cover">
+                    <div class="flex flex-col justify-between flex-1">
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-regular fa-star text-yellow-400 text-sm"></i>
+                                <span class="text-white text-sm">(3245 reviews)</span>
+                            </div>
+                            <p class="text-white font-black text-sm mb-2">NATIONAL MUSEUM OF CAMBODIA</p>
+                            <p class="text-white text-xs leading-5">The museum houses one of the world's largest
+                                collections of Khmer art, including sculptural, Khmer ceramics, bronzes, and
+                                ethnographic objects.</p>
+                        </div>
+                        <div class="flex gap-3 mt-3">
+                            <button class="bg-white text-red-800 font-bold text-sm px-5 py-2 rounded-lg">Button</button>
+                            <button
+                                class="border-2 border-white text-white font-bold text-sm px-5 py-2 rounded-lg">Button</button>
+                        </div>
+                    </div>
+                    <div class="w-px border-l border-dashed border-white opacity-40"></div>
+                    <div class="flex flex-col justify-between w-36">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <p class="text-white font-semibold text-sm">Information</p>
+                                <img src="/img/romdol.png" class="w-8 h-8 opacity-70" alt="">
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <i class="fa-solid fa-location-dot text-white text-xs"></i>
+                                <span class="text-white text-xs">Phnom Penh, Cambodia</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-phone text-white text-xs"></i>
+                                <span class="text-white text-xs">+855 (0)23 211 753</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-center">
+                            <img src="/img/romdol.png" class="w-10 h-10 opacity-50" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-red-800 rounded-2xl p-5 flex gap-4 basis-5/12 grow">
+                    <img src="/img/national-museum-of-cambodia.png" class="w-44 h-44 rounded-xl object-cover">
+                    <div class="flex flex-col justify-between flex-1">
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-regular fa-star text-yellow-400 text-sm"></i>
+                                <span class="text-white text-sm">(3245 reviews)</span>
+                            </div>
+                            <p class="text-white font-black text-sm mb-2">NATIONAL MUSEUM OF CAMBODIA</p>
+                            <p class="text-white text-xs leading-5">The museum houses one of the world's largest
+                                collections of Khmer art, including sculptural, Khmer ceramics, bronzes, and
+                                ethnographic objects.</p>
+                        </div>
+                        <div class="flex gap-3 mt-3">
+                            <button class="bg-white text-red-800 font-bold text-sm px-5 py-2 rounded-lg">Button</button>
+                            <button
+                                class="border-2 border-white text-white font-bold text-sm px-5 py-2 rounded-lg">Button</button>
+                        </div>
+                    </div>
+                    <div class="w-px border-l border-dashed border-white opacity-40"></div>
+                    <div class="flex flex-col justify-between w-36">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <p class="text-white font-semibold text-sm">Information</p>
+                                <img src="/img/romdol.png" class="w-8 h-8 opacity-70" alt="">
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <i class="fa-solid fa-location-dot text-white text-xs"></i>
+                                <span class="text-white text-xs">Phnom Penh, Cambodia</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-phone text-white text-xs"></i>
+                                <span class="text-white text-xs">+855 (0)23 211 753</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-center">
+                            <img src="/img/romdol.png" class="w-10 h-10 opacity-50" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-red-800 rounded-2xl p-5 flex gap-4 basis-5/12 grow">
+                    <img src="/img/national-museum-of-cambodia.png" class="w-44 h-44 rounded-xl object-cover">
+                    <div class="flex flex-col justify-between flex-1">
+                        <div>
+                            <div class="flex items-center gap-1 mb-1">
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+                                <i class="fa-regular fa-star text-yellow-400 text-sm"></i>
+                                <span class="text-white text-sm">(3245 reviews)</span>
+                            </div>
+                            <p class="text-white font-black text-sm mb-2">NATIONAL MUSEUM OF CAMBODIA</p>
+                            <p class="text-white text-xs leading-5">The museum houses one of the world's largest
+                                collections of Khmer art, including sculptural, Khmer ceramics, bronzes, and
+                                ethnographic objects.</p>
+                        </div>
+                        <div class="flex gap-3 mt-3">
+                            <button class="bg-white text-red-800 font-bold text-sm px-5 py-2 rounded-lg">Button</button>
+                            <button
+                                class="border-2 border-white text-white font-bold text-sm px-5 py-2 rounded-lg">Button</button>
+                        </div>
+                    </div>
+                    <div class="w-px border-l border-dashed border-white opacity-40"></div>
+                    <div class="flex flex-col justify-between w-36">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <p class="text-white font-semibold text-sm">Information</p>
+                                <img src="/img/romdol.png" class="w-8 h-8 opacity-70" alt="">
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <i class="fa-solid fa-location-dot text-white text-xs"></i>
+                                <span class="text-white text-xs">Phnom Penh, Cambodia</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-phone text-white text-xs"></i>
+                                <span class="text-white text-xs">+855 (0)23 211 753</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-center">
+                            <img src="/img/romdol.png" class="w-10 h-10 opacity-50" alt="">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <section class="museums-event mt-20">
+                 <div class="flex justify-between items-center mb-6">
+                <h2 class="text-3xl font-bold">Museum's <span class="text-red-800 underline">Event</span></h2>
+            </div>
+
+                <div class="flex gap-10">
+                    <div class="card-left flex-1">
+                        <div class="card1-img bg-pink-100 rounded-3xl">
+                            <img src="/img/Group 1000005233.png" class="p-10 w-full" alt>
+                            <div class="flex justify-around rounded-3xl items-center px-10 pb-10">
+                                <img src="/img/event2.png" alt>
+                                <img src="/img/image.png" alt>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-right flex-1 p-10">
+                        <p class="text-2xl font-bold mb-3">International
+                            Museum Day</p>
+                        <p class="text-xl mb-4">A Global Celebration of
+                            museums and their impact</p>
+                        <p class="text-gray-600">International Museum Day
+                            (IMD) is an annual event held on May 18,
+                            organized by the International Council of
+                            Museums (ICOM) in cooperation with UNESCO. This
+                            special day...</p>
+
+                        <div class="flex items-center mt-4 gap-3">
+                            <img src="/img/clock.png" alt class="w-5 h-5">
+                            <p>12 January 2025 - 27 February 2024</p>
+                        </div>
+
+                        <hr class="my-4 border-gray-300">
+
+                        <div class="flex items-start mt-4 gap-3">
+                            <img src="/img/Vector.png" alt class="w-5 h-5 mt-1">
+                            <p>No. 24, Street 562, Sangkat Boeung Kak I,
+                                Khan Toul Kork, Phnom Penh, Cambodia</p>
+                        </div>
+
+                        <div class="mt-6">
+                            <button
+                                class="bg-red-800 hover:bg-red-800 text-white px-6 py-3 rounded-2xl flex items-center gap-3 transition-colors">
+                                <b>Read more</b>
+                                <img src="/img/arrow-right.png" alt class="w-5 h-5">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="mt-20">
+        <div class="container m-auto mb-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+                <div class="left1">
+                    <img src="/img/logo (1).png" alt style="height: 100px;">
+                    <p class="mt-3">Solid Stone, Eternal Memory</p>
+                </div>
+
+                <div class="left2">
+                    <h3 class="font-bold text-lg mb-4">Explore</h3>
+                    <p class="mb-2">Homepage</p>
+                    <p class="mb-2">Events</p>
+                    <p class="mb-2">Museum</p>
+                    <p class="mb-2">About Us</p>
+                </div>
+
+                <div class="left3">
+                    <h3 class="font-bold text-lg mb-4">Address</h3>
+                    <p class="mb-4">#12, St 323, Sangkat Beoung kak II, khan
+                        Toul kork, Phnom Penh, Cambodia</p>
+                    <h3 class="font-bold text-lg mb-2">Contacts</h3>
+                    <p>Contact information here</p>
+                </div>
+
+                <div class="right2">
+                    <h3 class="font-bold text-lg mb-4">Sponsor</h3>
+                    <div class="flex gap-3 mb-4">
+                        <img src="/img/footer/Untitled design (6) 1.png" alt class="h-12">
+                        <img src="/img/footer/Webcash.png" alt class="h-12">
+                    </div>
+                    <img src="/img/footer/PTC 1.png" alt class="h-12">
+                </div>
+            </div>
+        </div>
+
+        <div class="flex overflow-hidden">
+            <img src="/img/footer/pic1.png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (2).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (3).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (4).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (5).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (6).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1.png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (2).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (3).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (4).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (5).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (7).png" alt class="h-20 w-auto object-cover">
+            <img src="/img/footer/pic1 (1).png" alt class="h-20 w-auto object-cover">
+        </div>
+
+        <div class="bg-red-800 text-white text-center py-3 text-sm">
+            © 2025 Korea Software HRD Center | All Rights Reserved
+        </div>
+    </footer>
+</body>
+
+</html>
